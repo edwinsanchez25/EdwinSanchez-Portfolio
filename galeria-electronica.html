@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <tittle> Mi Portafolio </tittle>
+  <style>
+    html {
+        scroll-behavior: smooth;
+        }
+    .imagen-perfil {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+    }
+
+    .main-nav {
+      position: sticky;
+      background-color: white;
+      padding: 1px;
+      top: 0;
+      z-index: 2000;
+    }
+    .boton-subir-al-inicio {
+      position: fixed;
+      bottom: 60px;
+      right: 20px;
+      background: #5b0fe9;
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      transition: background 0.5s;
+    }
+     .boton-subir-al-inicio:hover {
+       background: blueviolet;
+    }
+
+    ul {
+      list-style-type: none;
+      margin:0;
+      padding:0;
+      overflow: hidden;
+      background-color: blueviolet;
+    }
+    li {
+      float: left;
+    }
+
+    li a {
+      display: block;
+      color:white;
+      padding: 14px;
+      text-decoration: none;
+    }
+
+    li a:hover {
+      background-color: #6f0b97;
+    }
+
+    .flex-container  { 
+      display: flex;
+      background-image: url("./images/4771413_2507432.jpg");
+      background-color: #f1f1f1;
+      margin: 0px;
+      padding: 20px;
+      font-size: 30px;
+    }
+    .card-gallery{
+        display: flex;
+        height: 900px;
+        border:  solid 1px white;
+        flex-direction: row;
+        flex-wrap:wrap;
+        gap: 2%;
+        padding: 20px;
+        justify-content: center;
+        align-items: flex-start;
+        align-content: flex-start;
+        background-color: aquamarine;
+    }
+
+    .card {
+        width: 180px;
+        height: 185px;
+        background-color: aqua;
+        border:  solid 1px black;
+        text-align: center;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+    }
+    .card img{
+        width: 100%;
+        height: 130px;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+@media (max-width: 590px)
+{
+ .card {
+        width: 100px;
+        height: 120px;
+        background-color: aqua;
+        border:  solid 1px black;
+        text-align: center;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
+    }
+    .card p{
+      margin-top: 1px;
+    }
+
+
+     .card img{
+        width: 100%;
+        height: 70px;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+     .flex-container  { 
+      display: flex;
+      background-image: url("./images/4771413_2507432.jpg");
+      background-color: #f1f1f1;
+      margin: 0px;
+      padding: 20px;
+      font-size: 30px;
+    }
+    .card-gallery{
+        display: flex;
+        height: 900px;
+        border:  solid 1px white;
+        flex-direction: row;
+        flex-wrap:wrap;
+        gap: 2%;
+        padding: 20px;
+        justify-content: center;
+        align-items: flex-start;
+        align-content: flex-start;
+        background-color: aquamarine;
+    }
+    
+}
+
+  </style>  
+</head>
+
+<body bgcolor="#a4d1dd">
+  <a name="subir-inicio"></a>
+  <header>
+    <div class="flex-container">
+      <div>
+        <img src="https://www.oymas.edu.do/tools/avatar-upload/files/fDndNHchlGFqJHg08-sist-1-101-avatar.jpeg" alt="Perfil" class="imagen-perfil">
+      </div>
+      <div style="color: white; padding-left: 30px;" >
+        Edwin Sánchez
+        <div style="font-style: italic;font-size: smaller;">Desarrollador Full Stack</div>
+        <div style="font-style: italic;font-size: small;">Talendig</div>
+      </br>
+        <div>PROYECTOS EXTERNOS DE ELECTRÓNICA</div>
+      </div>
+    </div>
+    <hr>
+    
+  </header>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#acercade">Acerca de</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="galeria-electronica.html">Proyectos Electrónica</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article>
+      <a href="#subir-inicio" class="boton-subir-al-inicio">Volver arriba</a>
+        <div class="card-gallery">
+            <div class="card">
+              <a href="https://unicrom.com/retardo-de-apagado-luz-de-cortesia/" target="_blank">
+                <img src="./galeria/retardo-apagado-luz-cortesía.png"></img>
+                <p>Apagado de luz automático</p>
+              </a>
+            </div>
+            <div class="card">
+                <a href="https://unicrom.com/luz-nocturna-automatica-con-555-rele/" target="_blank">
+                <img src="./galeria/luz-nocturna-automatica-555-rele-1.png"></img>
+                <p>Apagado de luz automático</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="https://unicrom.com/encender-led-con-pila-1-5-voltios/" target="_blank">
+                <img src="./galeria/encender-LED-pila-1-5-voltios.png"></img>
+                <p>LED con pila de 1.5v</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="https://unicrom.com/luces-led-traseras-y-de-freno-para-auto/" target="_blank">
+                <img src="./galeria/Luces-led-freno-auto.png"></img>
+                <p>Luces LED para auto</p>
+              </a>
+            </div>      
+            <div class="card">
+              <a href="https://unicrom.com/fuente-de-voltaje-para-dispositivos-usb/" target="_blank">
+                <img src="./galeria/fuente-5v-usb.png"></img>
+                <p>Fuente para USB</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="https://unicrom.com/obtener-12v-negativos-de-12v-positivos/" target="_blank">
+                <img src="./galeria/generador-12VDC-negativo-555.png"></img>
+                <p>12v negativo a partir de 12v+ para USB</p>
+              </a>
+            </div>
+            <div class="card">
+              <a href="https://unicrom.com/reductor-de-12-5-voltios-para-automovil/" target="_blank">
+                <img src="./galeria/reductor-12-5-v-auto.png"></img>
+                <p>Reductor de 12v a 5v</p>
+              </a>
+            </div>
+        </div>
+    </article>
+  </main>
+
+</html>

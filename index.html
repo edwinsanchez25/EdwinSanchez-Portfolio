@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <tittle> Mi Portafolio </tittle>
+  <style>
+        html {
+          scroll-behavior: smooth;
+        }
+    .imagen-perfil {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+    }
+      .main-nav {
+      position: sticky;
+      background-color: white;
+      padding: 1px;
+      top: 0;
+      z-index: 2000;
+    }
+    .boton-subir-al-inicio {
+      position: fixed;
+      bottom: 60px;
+      right: 20px;
+      background: #5b0fe9;
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      transition: background 0.5s;
+    }
+     .boton-subir-al-inicio:hover {
+       background: blueviolet;
+    }
+
+    ul {
+      list-style-type: none;
+      margin:0;
+      padding:0;
+      overflow: hidden;
+      background-color: blueviolet;
+    }
+    li {
+      float: left;
+    }
+
+    li a {
+      display: block;
+      color:white;
+      padding: 14px;
+      text-decoration: none;
+    }
+    .flex-container  { 
+      display: flex;
+      background-image: url("./images/4771413_2507432.jpg");
+      background-color: #f1f1f1;
+      margin: 0px;
+      padding: 20px;
+      font-size: 30px;
+    }
+
+    ul {
+      list-style-type: none;
+      margin:0;
+      padding:0;
+      overflow: hidden;
+      background-color: blueviolet;
+    }
+    li {
+      float: left;
+    }
+
+    li a {
+      display: block;
+      color:white;
+      padding: 14px;
+      text-decoration: none;
+    }
+
+    li a:hover {
+      background-color: #6f0b97;
+    }
+
+  </style>  
+</head>
+
+<body bgcolor="#a4d1dd">
+  <a name="subir-inicio"></a>
+  <header>
+    <div class="flex-container">
+      <div>
+        <img src="https://www.oymas.edu.do/tools/avatar-upload/files/fDndNHchlGFqJHg08-sist-1-101-avatar.jpeg" alt="Perfil" class="imagen-perfil">
+      </div>
+      <div style="color: white; padding-left: 30px;" >
+        Edwin Sánchez
+        <div style="font-style: italic;font-size: smaller;">Desarrollador Full Stack</div>
+        <div style="font-style: italic;font-size: small;">Talendig</div>
+      </div>
+    </div>
+    <hr>
+    
+  </header>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#acercade">Acerca de</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="galeria-electronica.html">Proyectos Electrónica</a></li>
+    </ul>
+  </nav>
+  <h1>Bienvenidos</h1>
+
+  <main>
+    <section id="inicio">
+      <a href="#subir-inicio" class="boton-subir-al-inicio">Volver arriba</a>
+      <h2>Inicio</h2>
+      <p>Esta es la sección de inicio</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit dignissim vivamus, ornare dapibus sociis nostra fames ridiculus mollis at nam felis, nascetur viverra turpis venenatis commodo rhoncus fringilla sagittis. Duis nisl id morbi justo ante dignissim bibendum i eu risus mollis aptent augue ullamcorper nostra habitasse, scelerisque nisl enim tortor porta consequat fringilla.
+
+        Iaculis morbi penatibus litora mi et magnis enim, class cum in est nunc vel, turpisatoque mi tempor aliquet justo, eleifend maecenas mollis curae facilisi rhoncus. Natoque fermentum felis dapibus velit penatibus id inceptos dis vivamus non eros donec, cursus vestibulum quis rhoncus aenean ultricies tristique class nibh in.</p>
+    </section>
+
+    <section id="acercade">
+      <h2>Acerca de</h2>
+      <p>Edwin Sánchez, Desarrollador Full Stack en Talendig, apasionado por crear soluciones digitales que impulsen el crecimiento de las empresas.
+Mi propósito es diseñar y desarrollar sitios web atractivos, funcionales y adaptados a las necesidades de cada cliente, asegurando además la correcta configuración y puesta en producción de cada proyecto.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Correo: edwinsanchez25@hotmail.com</p>
+      <p>Teléfono: 809-847-0323</p>
+      <p>Dirección: 30 de Mayo, Distrito Nacional</p>
+    </section>
+
+    <article>
+      <section>
+        <h2></h2>
+        <p></p>
+      </section>
+    </article>
+    <footer>
+      <a href="http://www.google.com">Bio</a>
+    </footer>
+  </main>
+
+  <footer>
+    <p>&copy; Derechos reservados, Edwin Sánchez 2025</p>
+  </footer>
+</body>
+
+</html>
