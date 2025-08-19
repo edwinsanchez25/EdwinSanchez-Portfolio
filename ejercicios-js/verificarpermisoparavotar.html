@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verificar Permiso para Votar</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <style>
+        button.boton-accionable {
+            /* Agregar los estilos del boton*/
+            display: block;
+        }
+
+        button.boton-accionable:hover {
+            /* Agregar los estilos del boton cuando se le pasa el mouse por encima*/
+            background-color: #6f0b97;
+            color: white;
+        }
+    </style>
+    <script>
+        function puedeVotar(objinput, objresultado) {
+            var edad = objinput.value;
+
+            if (edad <= 0) {
+                objresultado.value = "";
+                alert("introduzca un número mayor que 0 (cero)");
+                return;
+            }
+
+
+            if (edad >= 18) {
+                objresultado.value = "Puede votar!";
+            }
+            else if (edad < 18) {
+                objresultado.value = "Edad insuficiente para votar.";
+            }
+
+
+        }
+    </script>
+</head>
+
+
+<body id="ejercicio-practico-js" bgcolor="#a4d1dd">
+    <a name="subir-inicio"></a>
+    <header>
+    </header>
+
+    <h1>Verificar Permiso para Votar</h1>
+    <form action="javascript:puedeVotar(A,resultado)">
+        Edad: <input type="number" name="A" id="A" value="">
+        <input type="submit" value="Verificar">
+        </br>
+        <label for="resultado">Resultado:</label>
+        <input type="text" disabled id="resultado" name="resultado">
+    </form>
+</body>
+
+</html>

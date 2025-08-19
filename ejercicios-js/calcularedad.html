@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calcular Edad</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <style>
+        button.boton-accionable {
+            /* Agregar los estilos del boton*/
+            display: block;
+        }
+
+        button.boton-accionable:hover {
+            /* Agregar los estilos del boton cuando se le pasa el mouse por encima*/
+            background-color: #6f0b97;
+            color: white;
+        }
+    </style>
+    <script>
+        function calcularEdad(objinput, objresultado) {
+            const fecha = new Date();
+            var edad = objinput.value;
+
+            if (edad <= 0) {
+                objresultado.value ="";
+                alert("introduzca un número mayor que 0 (cero)");
+                return;
+            }
+
+            edad = fecha.getFullYear() - edad;
+            //alert(edad);
+
+            if (edad >= 18) {
+                objresultado.value = "Mayor de edad de " + edad + " años";
+            }
+            else if (edad < 18) {
+                objresultado.value = "Menor de edad de " + edad + " años";
+            }
+        }
+
+    </script>
+</head>
+
+<body id="ejercicio-practico-js" bgcolor="#a4d1dd">
+    <a name="subir-inicio"></a>
+    <header>
+    </header>
+
+    <h1>Calcular Edad</h1>
+    <form action="javascript:calcularEdad(A,resultado)">
+        Año Nacimiento: <input type="number" name="A" id="A" value="">
+        <input type="submit" value="Calcular">
+        </br>
+        <label for="resultado">Resultado:</label>
+        <input type="text" disabled id="resultado" name="resultado">
+    </form>
+</body>
+
+</html>

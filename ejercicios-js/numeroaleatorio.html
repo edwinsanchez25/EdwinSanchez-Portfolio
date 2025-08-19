@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generar Número Aleatorio</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <style>
+        button.boton-accionable {
+            /* Agregar los estilos del boton*/
+            display: block;
+        }
+
+        button.boton-accionable:hover {
+            /* Agregar los estilos del boton cuando se le pasa el mouse por encima*/
+            background-color: #6f0b97;
+            color: white;
+        }
+    </style>
+    <script>
+        function generarNumeroAleatorio(objresultado) {
+            var numero = Math.floor(Math.random() * 100);
+            objresultado.value = numero;
+        }
+    </script>
+</head>
+
+
+<body id="ejercicio-practico-js" bgcolor="#a4d1dd">
+    <a name="subir-inicio"></a>
+    <header>
+    </header>
+
+    <h1>Generar Número Aleatorio</h1>
+    <form action="javascript:generarNumeroAleatorio(resultado)">
+        <input type="submit" value="Generar">
+        </br>
+        <label for="resultado">Resultado:</label>
+        <input type="text" disabled id="resultado" name="resultado">
+    </form>
+</body>
+
+</html>

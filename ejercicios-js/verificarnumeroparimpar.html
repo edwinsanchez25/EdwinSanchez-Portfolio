@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verificar Número Par/Impar</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <style>
+        button.boton-accionable {
+            /* Agregar los estilos del boton*/
+            display: block;
+        }
+
+        button.boton-accionable:hover {
+            /* Agregar los estilos del boton cuando se le pasa el mouse por encima*/
+            background-color: #6f0b97;
+            color: white;
+        }
+    </style>
+    <script>
+        function verificarNumeroPares(objinput, objresultado) {
+            var numero = objinput.value;
+
+            if (numero <= 0) {
+                objresultado.value = "";
+                alert("introduzca un número mayor que 0 (cero)");
+                return;
+            }
+
+            numero = numero % 2
+
+            switch (numero) {
+                case 0:
+                    objresultado.value = "Par";
+                    break;
+                case 1:
+                    objresultado.value = "Impar";
+                    break;
+
+            }
+
+        }
+    </script>
+</head>
+
+<body id="ejercicio-practico-js" bgcolor="#a4d1dd">
+    <a name="subir-inicio"></a>
+    <header>
+    </header>
+
+    <h1>Verificar Número Par/Impar</h1>
+    <form action="javascript:verificarNumeroPares(A,resultado)">
+        Número: <input type="number" name="A" id="A" value="">
+        <input type="submit" value="Verificar">
+        </br>
+        <label for="resultado">Resultado:</label>
+        <input type="text" disabled id="resultado" name="resultado">
+    </form>
+</body>
+
+</html>

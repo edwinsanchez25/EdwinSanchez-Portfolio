@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparar Dos Números</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <style>
+        button.boton-accionable {
+            /* Agregar los estilos del boton*/
+            display: block;
+        }
+
+        button.boton-accionable:hover {
+            /* Agregar los estilos del boton cuando se le pasa el mouse por encima*/
+            background-color: #6f0b97;
+            color: white;
+        }
+    </style>
+    <script>
+        function compararNumeros(objinput, objinput2, objresultado) {
+            var num1 = objinput.value;
+            var num2 = objinput2.value;
+
+            if (num1 <= 0) {
+                objresultado.value = "";
+                alert("introduzca un número mayor que 0 (cero)");
+                return;
+            }
+            if (num2 <= 0) {
+                objresultado.value = "";
+                alert("introduzca un número mayor que 0 (cero)");
+                return;
+            }
+
+
+            if (num1 == num2) {
+                objresultado.value = "Números iguales";
+            }
+            else {
+                objresultado.value = "Números diferentes";
+            }
+
+        }
+    </script>
+</head>
+
+
+<body id="ejercicio-practico-js" bgcolor="#a4d1dd">
+    <a name="subir-inicio"></a>
+    <header>
+    </header>
+
+    <h1>Comparar Dos Números</h1>
+    <form action="javascript:compararNumeros(A,B,resultado)">
+        Número 1: <input type="number" name="A" id="A" value="">
+        Número 2: <input type="number" name="B" id="B" value="">
+        <input type="submit" value="Comparar">
+        </br>
+        <label for="resultado">Resultado:</label>
+        <input type="text" disabled id="resultado" name="resultado">
+    </form>
+</body>
+
+</html>

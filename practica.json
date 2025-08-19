@@ -1,0 +1,22 @@
+{"Personas":[
+
+    {"Nombre":"Ana",
+    "Edad":20,
+    "Grado":3,
+    "Especialidad":"Biologia"
+    },
+
+    {"Nombre":"Carlos",
+    "Edad":21,
+    "Grado":3,
+    "Especialidad":"Física"
+    },
+
+    {"Nombre":"Diana",
+    "Edad":22,
+    "Grado":4,
+    "Especialidad":"Química"
+    }
+    
+]
+}
